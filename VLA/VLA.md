@@ -30,6 +30,7 @@
 - [jonyzhang2023/awesome-embodied-vla-va-vln](https://github.com/jonyzhang2023/awesome-embodied-vla-va-vln)
 - [Mininglamp-AI/Mano-P](https://github.com/Mininglamp-AI/Mano-P)
 - https://github.com/Xbotics-Embodied-AI-club/Xbotics-Embodied-Guide
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)：具身智能与机器人资源索引，收录 VLA 模型、仿真工具、机器人数据集和评测基准。
 
 # Blog
 
