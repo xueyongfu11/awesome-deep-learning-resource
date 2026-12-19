@@ -6,6 +6,7 @@
 
 - https://github.com/TingFree/NLPer-Arsenal
 - https://github.com/labmlai/annotated_deep_learning_paper_implementations
+- [AI Paper Notes](https://github.com/zhaoyang97/Paper-Notes)：按会议和研究方向整理的中文论文解读，覆盖大模型、自然语言处理和计算机视觉。
 
 - https://github.com/CLUEbenchmark/DataCLUE
   - 不同与传统的以模型为中心的AI，该repo是关于以数据为中心的AI
