@@ -83,8 +83,10 @@
 
 
 
-# 博客Blog
+# Blog
 
+- [vLLM Agentic 推理｜面向 Agent 负载的推理优化](https://zhuanlan.zhihu.com/p/2100256469585340391)
+- [GLM5.2 大规模模型集群推理实践](https://mp.weixin.qq.com/s/94rkptUsAvq2dXTyI92oEg)
 - [大模型部署的方案](https://mp.weixin.qq.com/s/hSFuULV-7bykz-zRmG5CXA)
 - [大语言模型推理性能优化汇总](https://mp.weixin.qq.com/s/9mfx5ePcWYvWogeOMPTnqA)
 - [推理部署工程师面试题库](https://zhuanlan.zhihu.com/p/673046520)
@@ -94,6 +96,7 @@
 
 ## 大模型加速
 
+- [FP8 Attention 中的精度优化：逆序计算与缩放因子选择](https://zhuanlan.zhihu.com/p/2038747362596737621)
 - [全栈Transformer推理优化第二季：部署长上下文模型-翻译](https://zhuanlan.zhihu.com/p/697244539)
 - [大模型推理妙招—投机采样（Speculative Decoding）](https://zhuanlan.zhihu.com/p/651359908)
 
@@ -101,6 +104,7 @@
 
 ## 大模型并行训练
 
+- [如何估算训练一个大语言模型（LLM）所需的 GPU 数量](https://mp.weixin.qq.com/s/2YE_nwSGSty5ewrRsVwhcw)
 - [大模型训练之：数据并行上篇(DP, DDP与ZeRO)](https://zhuanlan.zhihu.com/p/617133971)
 - [大模型训练之：数据并行下篇( DeepSpeed ZeRO，零冗余优化)](https://zhuanlan.zhihu.com/p/618865052)
 

@@ -152,6 +152,9 @@
 
 ### Blog
 
+- [2 万字详解 MoE：模型结构与工程实现](https://mp.weixin.qq.com/s/devmnLbP8PKUlZ1480SCkQ)
+- [MoE 推理的通信暗战：从 DeepEP 到 LPLB，All-to-All 延迟压缩 90% 的工程实践](https://mp.weixin.qq.com/s/zp2I-vIw_ufzxno1WNrxLQ)
+  - 文中提到的通信优化方案和试错过程很有参考价值。
 - [MoE 入门介绍 核心工作回顾 模型篇](https://zhuanlan.zhihu.com/p/671434414)
 - [Mixture-of-Experts (MoE) 经典论文一览](https://zhuanlan.zhihu.com/p/542465517)
 - [对MoE大模型的训练和推理做分布式加速——DeepSpeed-MoE论文速读](https://zhuanlan.zhihu.com/p/466363675)

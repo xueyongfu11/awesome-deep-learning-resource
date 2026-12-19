@@ -4,7 +4,21 @@
 
 # Quantization
 
+## Blog
+
+- [SM90 实现 MXFP4 W4A8 的思路](https://zhuanlan.zhihu.com/p/2080291789655774032)
+
+- [GGUF 格式完美指南](https://blog.mikihands.com/zh-hans/whitedec/2025/11/20/gguf-format-complete-guide-local-llm-new-standard/)
+- [大模型量化概述](https://mp.weixin.qq.com/s/_bF6nQ6jVoj-_fAY8L5RvQ)
+  - 分为量化感知训练、量化感知微调、训练后量化
 - [量化那些事之KVCache的量化](https://zhuanlan.zhihu.com/p/691537237)
+
+- [pytorch profiler 性能分析 demo](https://zhuanlan.zhihu.com/p/403957917)
+
+## Repo
+
+- https://github.com/vllm-project/humming
+  - 通用高性能量化推理算子库
 
 - https://github.com/openppl-public/ppq
 
@@ -15,14 +29,9 @@
 - https://github.com/intel/neural-compressor
   - Intel开源的模型量化、稀疏、剪枝、蒸馏等技术框架
 
-- [pytorch profiler 性能分析 demo](https://zhuanlan.zhihu.com/p/403957917)
-
 - https://github.com/666DZY666/micronet
   - 剪枝、量化
 
-- [大模型量化概述](https://mp.weixin.qq.com/s/_bF6nQ6jVoj-_fAY8L5RvQ)
-  - 分为量化感知训练、量化感知微调、训练后量化
-- [GGUF 格式完美指南](https://blog.mikihands.com/zh-hans/whitedec/2025/11/20/gguf-format-complete-guide-local-llm-new-standard/)
 
 
 # Quantization-aware train/finetune

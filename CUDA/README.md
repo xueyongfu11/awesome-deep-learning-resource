@@ -11,6 +11,15 @@
 - LeetCUDA-cuda学习笔记：https://github.com/xlite-dev/LeetCUDA
 - AI基础设施：https://github.com/Infrasys-AI/AISystem
 
+## Blog
+
+- [清微智能面试记录](https://zhuanlan.zhihu.com/p/2083585174705550661)
+
+## Repo
+
+- KernelBench：https://github.com/ScalingIntelligence/KernelBench
+  - 评测大语言模型编写 GPU 算子的正确性和性能
+
 ## cuda基础入门
 
 - [显卡，显卡驱动,nvcc, cuda driver,cudatoolkit,cudnn介绍](https://zhuanlan.zhihu.com/p/91334380)
