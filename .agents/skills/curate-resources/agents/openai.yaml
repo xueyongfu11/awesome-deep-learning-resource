@@ -1,0 +1,4 @@
+interface:
+  display_name: "整理学习资源"
+  short_description: "按技术主题整理博客与 GitHub 项目，沿用仓库已有的 Markdown 格式"
+  default_prompt: "使用 $curate-resources 将这些链接按主题整理到当前仓库。"
